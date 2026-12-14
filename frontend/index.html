@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Perpustakaan</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Perpustakaan</h1>
+    <div id="auth-info"></div>
+  </header>
+
+  <section>
+    <h2>Tambah Buku</h2>
+    <form id="book-form" novalidate>
+      <input type="text" name="title" placeholder="Judul buku">
+      <p class="error" id="error-title"></p>
+      <input type="text" name="author" placeholder="Penulis">
+      <p class="error" id="error-author"></p>
+      <input type="file" name="file_path" accept="image/*">
+      <p class="error" id="error-file_path"></p>
+      <button type="submit">Simpan</button>
+    </form>
+  </section>
+
+  <section>
+    <h2>Katalog Buku</h2>
+    <p id="status-message"></p>
+    <div id="book-list"></div>
+    <div id="pagination"></div>
+  </section>
+
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
